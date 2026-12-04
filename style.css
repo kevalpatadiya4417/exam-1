@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  width: 1800px;
+  overflow-x: hidden;
+}
+
+header {
+  height: 180px;
+  width: 80%;
+  border: 1px solid grey;
+  border-radius: 10px;
+  margin-left: 50px;
+  margin-top: 20px;
+  background-color: #f0f3f2;
+}
+
+.title {
+  line-height: 40px;
+  margin: 20px;
+  margin-left: 40px;
+}
+
+.title a {
+  text-decoration: none;
+  background-color: white;
+  color: black;
+}
+
+.Heading {
+  padding-left: 3px;
+  font-size: 30px;
+  padding-bottom: 3px;
+}
+
+.btn {
+  height: 40px;
+  width: 450px;
+  border-radius: 5px;
+}
+
+.Zoom {
+  padding-left: 210px;
+}
+
+.color {
+  padding-left: 3px;
+  padding-bottom: 8px;
+  font-size: 18px;
+}
+
+.title-img {
+  position: absolute;
+  margin-left: 750px;
+  top: 50px;
+  height: 120px;
+  width: 180px;
+}
+
+.Product {
+  margin-top: 30px;
+  margin-left: 50px;
+  display: flex;
+  font-size: 20px;
+}
+
+.btn-2 {
+  display: flex;
+  gap: 30px;
+}
+
+.first {
+  width: 90px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.second {
+  width: 380px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn-2 {
+  margin-left: 1000px;
+  width: 280px;
+  height: 30px;
+  display: flex;
+  /* font-size: 25px; */
+}
+
+.card-section {
+  display: flex;
+  margin-left: 40px;
+  gap: 44px;
+}
+
+.card {
+  height: 360px;
+  width: 320px;
+  border: 1px solid grey;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+/* .sale-box {
+  position: relative;
+} */
+
+.sale {
+  margin-top: 10px;
+  margin-left: 8px;
+  height: 20px;
+  width: 50px;
+  /* border: 1px solid red; */
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  text-align: center;
+}
+
+.off {
+  height: 20px;
+  width: 50px;
+  border: 1px solid green;
+  text-align: center;
+  background-color: #159447;
+  color: white;
+  border-radius: 5px;
+  margin-left: 8px;
+  margin-top: 5px;
+  /* padding: 10px; */
+}
+
+.card-img img {
+  position: relative;
+  background-color: red;
+  height: 180px;
+  width: 150px;
+  margin-left: 90px;
+  margin-top: -10px;
+}
+
+.grey {
+  color: grey;
+  padding-left: 12px;
+  padding-top: 8px;
+}
+
+.product-name {
+  padding-top: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  padding-left: 12px;
+}
+
+.star {
+  color: gold;
+  font-size: 14px;
+  padding-top: 12px;
+  padding-left: 12px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+}
+
+span {
+  color: grey;
+}
+
+.money {
+  font-weight: 500;
+  font-size: 20px;
+  padding-top: 14px;
+  margin-top: -3px;
+  padding-left: 12px;
+}
+
+del {
+  color: grey;
+  margin-top: 3px;
+  font-size: 14px;
+}
+
+.add {
+  text-align: center;
+  /* justify-content: center; */
+  /* align-items: center; */
+  height: 30px;
+  width: 60px;
+  border: 1px solid green;
+  padding-top: 4px;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  margin-top: 3px;
+  margin-right: 10px;
+}
+
+.card-img-1 img {
+  position: relative;
+  background-color: red;
+  height: 150px;
+  width: 180px;
+  margin-left: 70px;
+  margin-top: 30px;
+}
+
+.top {
+  margin-top: 44px;
+}
+
+.top-1 {
+  margin-top: 10px;
+}
+
+.buy {
+  width: 160px;
+  height: 23px;
+  border: 1px solid red;
+  color: white;
+  background-color: red;
+  text-align: center;
+  margin-top: 10px;
+  margin-left: 5px;
+  border-radius: 5px;
+  padding: 3px;
+}
+
+.card-img-2 img {
+  position: relative;
+  background-color: red;
+  height: 170px;
+  width: 150px;
+  margin-left: 90px;
+  margin-top: 20px;
+}
